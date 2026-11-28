@@ -1,5 +1,9 @@
 # THE WORLD TODAY — Saturday 28 November 2026
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/rizkyptrp/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/rizkyptrp/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 Entry for make.fun bounty **news-image-20261128**: "Sum up 28 November's world
 news in one image" ($100 pool, top 50 share).
 
@@ -46,3 +50,13 @@ identical bytes. The image is 1024×1024 px, 202,251 bytes (limit 1 MiB).
 - PNG validated: signature, IHDR 1024×1024, all chunk CRCs pass.
 - Legibility checked at 300 px wide: masthead, date, lead headline and
   column structure all read clearly.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=67v2e6cq&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
